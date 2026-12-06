@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diskverify"
+version = "0.1.0"
+description = "Handoff-disk verification and wipe permit service"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.100",
+    "uvicorn[standard]>=0.23",
+    "pydantic>=2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "httpx>=0.24"]
+
+[tool.setuptools]
+packages = ["app"]

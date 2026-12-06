@@ -1,0 +1,11 @@
+.git
+.gitignore
+data/
+tests/
+scripts/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+.pytest_cache/
+__pycache__/
+*.py[cod]
